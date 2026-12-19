@@ -1,17 +1,44 @@
 name: Gatsby Publish
 
+# TEST MODE: runs only on the ci/modernize-deploy branch and publishes to the
+# throwaway `deploy-test` branch. Live site (master) is not touched.
+# After verification: trigger -> dev, publish_branch -> master.
 on:
   push:
     branches:
-      - dev
+      - ci/modernize-deploy
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: deploy
+  cancel-in-progress: true
 
 jobs:
-  build:
+  build-deploy:
+    runs-on: ubuntu-latest
     env:
       KEY_VAL: ${{ secrets.key_val }}
-    runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v1
-      - uses: enriikke/gatsby-gh-pages-action@v2
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
         with:
-          access-token: ${{ secrets.deploy }}
+          node-version: 20
+          cache: yarn
+
+      - run: node -v && yarn -v
+
+      - run: yarn install --frozen-lockfile
+
+      - run: yarn build
+
+      - uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_branch: deploy-test
+          publish_dir: ./public
+          cname: guptaparas.in
+          force_orphan: true
