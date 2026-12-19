@@ -33,12 +33,10 @@ exports.onRenderBody = ({ setPreBodyComponents }) => {
               } catch (err) {}
             }
 
-            let darkQuery = window.matchMedia('(prefers-color-scheme: dark)')
-            darkQuery.addListener(e => {
-              window.__setPreferredTheme(e.matches ? 'dark' : 'light')
-            })
-            
-            setTheme(preferredTheme || (darkQuery.matches ? 'dark' : 'light'))
+            // Default to light; only use dark if the visitor chose it before.
+            // (Following the OS setting here conflicted with the blog's
+            // theme state and caused a dark -> light flash on load.)
+            setTheme(preferredTheme === 'dark' ? 'dark' : 'light')
           })()
         `,
       },

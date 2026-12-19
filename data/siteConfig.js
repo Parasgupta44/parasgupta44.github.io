@@ -104,10 +104,6 @@ module.exports = {
       url: '/',
     },
     {
-      label: 'Portfolio',
-      url: '/portifolio/',
-    },
-    {
       label: 'Blog',
       url: '/blogIndex/',
     },

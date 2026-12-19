@@ -57,7 +57,7 @@
   ],
   "license": "MIT",
   "scripts": {
-    "build": "export NODE_OPTIONS=--openssl-legacy-provider; gatsby build",
+    "build": "node scripts/build.js",
     "develop": "gatsby develop",
     "start": "npm run develop",
     "deploy": "gatsby build --prefix-paths && gh-pages -d public",

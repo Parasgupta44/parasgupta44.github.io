@@ -79,7 +79,7 @@ module.exports = {
     {
       resolve: `gatsby-plugin-google-fonts`,
       options: {
-        fonts: [`Oswald`, 'Press Start 2P', 'Luckiest Guy', 'Special Elite'],
+        fonts: ['Special Elite'], // used by the 404 page hero title
         display: 'swap',
       },
     },

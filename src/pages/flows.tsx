@@ -95,7 +95,12 @@ const Flows = () => {
         keywords={config.keyWords}
       />
       {isBrowser && (
-        <Sketch setup={setup} draw={draw} doubleClicked={doubleClicked} />
+        <Sketch
+          setup={setup}
+          draw={draw}
+          doubleClicked={doubleClicked}
+          windowResized={windowResized}
+        />
       )}
     </div>
   )
