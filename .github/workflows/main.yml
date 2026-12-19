@@ -1,12 +1,12 @@
 name: Gatsby Publish
 
-# TEST MODE: runs only on the ci/modernize-deploy branch and publishes to the
-# throwaway `deploy-test` branch. Live site (master) is not touched.
-# After verification: trigger -> dev, publish_branch -> master.
+# Push to dev -> build the Gatsby site -> force-push public/ as a single
+# commit to master, which GitHub Pages serves at guptaparas.in.
+# Rollback: git push -f origin live-backup-2026-12:master
 on:
   push:
     branches:
-      - ci/modernize-deploy
+      - dev
   workflow_dispatch:
 
 permissions:
@@ -38,7 +38,7 @@ jobs:
       - uses: peaceiris/actions-gh-pages@v4
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
-          publish_branch: deploy-test
+          publish_branch: master
           publish_dir: ./public
           cname: guptaparas.in
           force_orphan: true
