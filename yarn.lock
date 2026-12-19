@@ -1820,14 +1820,6 @@
     "core-js" "^3.4.1"
     "regenerator-runtime" "^0.13.3"
 
-"@loadable/component@5.12.0":
-  "integrity" "sha512-eDG7FPZ8tCFA/mqu2IrYV6eS+UxGBo21PwtEV9QpkpYrx25xKRXzJUm36yfQPK3o7jXu43xpPkwiU4mLWcjJlw=="
-  "resolved" "https://registry.npmjs.org/@loadable/component/-/component-5.12.0.tgz"
-  "version" "5.12.0"
-  dependencies:
-    "@babel/runtime" "^7.7.7"
-    "hoist-non-react-statics" "^3.3.1"
-
 "@mdx-js/mdx@^1.6.5":
   "integrity" "sha512-DC13eeEM0Dv9OD+UVhyB69BlV29d2eoAmfiR/XdgNl4R7YmRNEPGRD3QvGUdRUDxYdJBHauMz5ZIV507cNXXaA=="
   "resolved" "https://registry.npmjs.org/@mdx-js/mdx/-/mdx-1.6.5.tgz"
@@ -1932,22 +1924,6 @@
     "lodash.debounce" "^4.0.8"
     "native-url" "^0.2.6"
     "schema-utils" "^2.6.5"
-
-"@popmotion/easing@^1.0.1", "@popmotion/easing@^1.0.2":
-  "integrity" "sha512-IkdW0TNmRnWTeWI7aGQIVDbKXPWHVEYdGgd5ZR4SH/Ty/61p63jCjrPxX1XrR7IGkl08bjhJROStD7j+RKgoIw=="
-  "resolved" "https://registry.npmjs.org/@popmotion/easing/-/easing-1.0.2.tgz"
-  "version" "1.0.2"
-
-"@popmotion/popcorn@^0.4.2", "@popmotion/popcorn@^0.4.4":
-  "integrity" "sha512-jYO/8319fKoNLMlY4ZJPiPu8Ea8occYwRZhxpaNn/kZsK4QG2E7XFlXZMJBsTWDw7I1i0uaqyC4zn1nwEezLzg=="
-  "resolved" "https://registry.npmjs.org/@popmotion/popcorn/-/popcorn-0.4.4.tgz"
-  "version" "0.4.4"
-  dependencies:
-    "@popmotion/easing" "^1.0.1"
-    "framesync" "^4.0.1"
-    "hey-listen" "^1.0.8"
-    "style-value-types" "^3.1.7"
-    "tslib" "^1.10.0"
 
 "@reach/alert@0.10.3":
   "integrity" "sha512-Nu0XRKsHdM4gblgIgfTyJSl2KV1vrRTVVCVpol/f/ZVckTXAM/qN0C+JCCZSMfdjtt3u29CX6pRNkVu3PLfYsQ=="
@@ -3313,13 +3289,6 @@
     "eslint-visitor-keys" "^1.0.0"
     "resolve" "^1.12.0"
 
-"babel-extract-comments@^1.0.0":
-  "integrity" "sha512-qWWzi4TlddohA91bFwgt6zO/J0X+io7Qp184Fw0m2JYRSTZnJbFR8+07KmzudHCZgOiKRCrjhylwv9Xd8gfhVQ=="
-  "resolved" "https://registry.npmjs.org/babel-extract-comments/-/babel-extract-comments-1.0.0.tgz"
-  "version" "1.0.0"
-  dependencies:
-    "babylon" "^6.18.0"
-
 "babel-loader@^8.1.0":
   "integrity" "sha512-7q7nC1tYOrqvUrN3LQK4GwSk/TQorZSOlO9C+RZDZpODgyN4ZlCqE5q9cDsyWOliN+aU9B4JX01xK9eJXowJLw=="
   "resolved" "https://registry.npmjs.org/babel-loader/-/babel-loader-8.1.0.tgz"
@@ -3405,23 +3374,10 @@
   "resolved" "https://registry.npmjs.org/babel-plugin-syntax-jsx/-/babel-plugin-syntax-jsx-6.18.0.tgz"
   "version" "6.18.0"
 
-"babel-plugin-syntax-object-rest-spread@^6.8.0":
-  "integrity" "sha1-/WU28rzhODb/o6VFjEkDpZe7O/U="
-  "resolved" "https://registry.npmjs.org/babel-plugin-syntax-object-rest-spread/-/babel-plugin-syntax-object-rest-spread-6.13.0.tgz"
-  "version" "6.13.0"
-
 "babel-plugin-syntax-trailing-function-commas@^7.0.0-beta.0":
   "integrity" "sha512-Xj9XuRuz3nTSbaTXWv3itLOcxyF4oPD8douBBmj7U9BBC6nEBYfyOJYQMf/8PJAFotC62UY5dFfIGEPr7WswzQ=="
   "resolved" "https://registry.npmjs.org/babel-plugin-syntax-trailing-function-commas/-/babel-plugin-syntax-trailing-function-commas-7.0.0-beta.0.tgz"
   "version" "7.0.0-beta.0"
-
-"babel-plugin-transform-object-rest-spread@^6.26.0":
-  "integrity" "sha1-DzZpLVD+9rfi1LOsFHgTepY7ewY="
-  "resolved" "https://registry.npmjs.org/babel-plugin-transform-object-rest-spread/-/babel-plugin-transform-object-rest-spread-6.26.0.tgz"
-  "version" "6.26.0"
-  dependencies:
-    "babel-plugin-syntax-object-rest-spread" "^6.8.0"
-    "babel-runtime" "^6.26.0"
 
 "babel-plugin-transform-react-remove-prop-types@^0.4.24":
   "integrity" "sha512-eqj0hVcJUR57/Ug2zE1Yswsw4LhuqqHhD+8v120T1cl3kjg76QwtyBrdIk4WVwK+lAhBJVYCd/v+4nc4y+8JsA=="
@@ -3487,11 +3443,6 @@
   dependencies:
     "core-js" "^2.4.0"
     "regenerator-runtime" "^0.11.0"
-
-"babylon@^6.18.0":
-  "integrity" "sha512-q/UEjfGJ2Cm3oKV71DJz9d25TPnq5rhBVL2Q4fA5wcC3jcrdn7+SssEybFIxwAvvP+YCsCYNKughoF33GxgycQ=="
-  "resolved" "https://registry.npmjs.org/babylon/-/babylon-6.18.0.tgz"
-  "version" "6.18.0"
 
 "backo2@^1.0.2", "backo2@1.0.2":
   "integrity" "sha1-MasayLEpNjRj41s+u2n038+6eUc="
@@ -7085,30 +7036,6 @@
   dependencies:
     "map-cache" "^0.2.2"
 
-"framer-motion@1.11.0":
-  "integrity" "sha512-DkJFWAHIv57L4xu8Ufq9GMs9Ifqpgt5Yi55pc4NQos8TUGomgbLlnwpO1IXK85X5K1dVNKuTZMiqjWZLeOfG/A=="
-  "resolved" "https://registry.npmjs.org/framer-motion/-/framer-motion-1.11.0.tgz"
-  "version" "1.11.0"
-  dependencies:
-    "@popmotion/easing" "^1.0.2"
-    "@popmotion/popcorn" "^0.4.2"
-    "framesync" "^4.0.4"
-    "hey-listen" "^1.0.8"
-    "popmotion" "9.0.0-beta-8"
-    "style-value-types" "^3.1.6"
-    "stylefire" "^7.0.2"
-    "tslib" "^1.10.0"
-  optionalDependencies:
-    "@emotion/is-prop-valid" "^0.8.2"
-
-"framesync@^4.0.0", "framesync@^4.0.1", "framesync@^4.0.4":
-  "integrity" "sha512-mdP0WvVHe0/qA62KG2LFUAOiWLng5GLpscRlwzBxu2VXOp6B8hNs5C5XlFigsMgrfDrr2YbqTsgdWZTc4RXRMQ=="
-  "resolved" "https://registry.npmjs.org/framesync/-/framesync-4.0.4.tgz"
-  "version" "4.0.4"
-  dependencies:
-    "hey-listen" "^1.0.8"
-    "tslib" "^1.10.0"
-
 "fresh@0.5.2":
   "integrity" "sha1-PYyt2Q2XZWn6g1qx+OSyOhBWBac="
   "resolved" "https://registry.npmjs.org/fresh/-/fresh-0.5.2.tgz"
@@ -7131,15 +7058,6 @@
   "integrity" "sha1-zyVVTKBQ3EmuZla0HeQiWJidy84="
   "resolved" "https://registry.npmjs.org/fs-exists-cached/-/fs-exists-cached-1.0.0.tgz"
   "version" "1.0.0"
-
-"fs-extra@^4.0.2":
-  "integrity" "sha512-q6rbdDd1o2mAnQreO7YADIxf/Whx4AHBiRf6d+/cVT8h44ss+lHgxf1FemcqDnQt9X3ct4McHr+JMGlYSsK7Cg=="
-  "resolved" "https://registry.npmjs.org/fs-extra/-/fs-extra-4.0.3.tgz"
-  "version" "4.0.3"
-  dependencies:
-    "graceful-fs" "^4.1.2"
-    "jsonfile" "^4.0.0"
-    "universalify" "^0.1.0"
 
 "fs-extra@^8.1.0":
   "integrity" "sha512-yhlQgA6mnOJUKOsRUFsgJdQCvkKhcz8tlZG5HBQfReYZy46OwLcY+Zia0mtdHsOo9y/hP+CxMN0TU9QxoOtG4g=="
@@ -7278,19 +7196,6 @@
     "proper-lockfile" "^4.1.1"
     "xdg-basedir" "^4.0.0"
 
-"gatsby-core-utils@^1.3.19":
-  "integrity" "sha512-nwiU17m2lihvN7IOkBTj4n2WKc7Eb569Vv7G8dmuwthmjIB6ml98Quno5fRBCz+2DBF6R60boDfc84Qdct1LPw=="
-  "resolved" "https://registry.npmjs.org/gatsby-core-utils/-/gatsby-core-utils-1.3.19.tgz"
-  "version" "1.3.19"
-  dependencies:
-    "ci-info" "2.0.0"
-    "configstore" "^5.0.1"
-    "fs-extra" "^8.1.0"
-    "node-object-hash" "^2.0.0"
-    "proper-lockfile" "^4.1.1"
-    "tmp" "^0.2.1"
-    "xdg-basedir" "^4.0.0"
-
 "gatsby-core-utils@^1.3.5":
   "integrity" "sha512-kbwJ5BeQ8OixJVuBb1AGRL6vdkFz9nFBa6gXqjQ6AAXHhYDrjOYrRMIENT1QLoabWo6tlh0Hyl1agfWaQwW8lg=="
   "resolved" "https://registry.npmjs.org/gatsby-core-utils/-/gatsby-core-utils-1.3.5.tgz"
@@ -7388,11 +7293,6 @@
     "@babel/runtime" "^7.10.2"
     "minimatch" "3.0.4"
 
-"gatsby-plugin-google-fonts@^1.0.1":
-  "integrity" "sha512-p1NVkn27GUnDA5qHM+Z4cCcLCJIardzZXMon3640sT4xuL/AZJbsx3HEt2KY/5oZu0UXIkytkxzV2Da4rQeUIg=="
-  "resolved" "https://registry.npmjs.org/gatsby-plugin-google-fonts/-/gatsby-plugin-google-fonts-1.0.1.tgz"
-  "version" "1.0.1"
-
 "gatsby-plugin-manifest@^2.4.5":
   "integrity" "sha512-IpgLRPxomeKPtGUMxXKxcS3QOvr1MwHB+D17Z31IedCUZZhthA3MTM6Ry+imKXqxXDXVBbsU6O6L5wJRmdWo9Q=="
   "resolved" "https://registry.npmjs.org/gatsby-plugin-manifest/-/gatsby-plugin-manifest-2.4.11.tgz"
@@ -7402,19 +7302,6 @@
     "gatsby-core-utils" "^1.3.5"
     "semver" "^5.7.1"
     "sharp" "^0.25.1"
-
-"gatsby-plugin-offline@^3.2.27":
-  "integrity" "sha512-afuMVRw/F9Vj0gXtlMkt/zdrU6uOQfutiSfnmdNwzV6A4co1hILR2uk9D6LLO2XmM7pzNP8YweG+CURxi/uRjg=="
-  "resolved" "https://registry.npmjs.org/gatsby-plugin-offline/-/gatsby-plugin-offline-3.2.27.tgz"
-  "version" "3.2.27"
-  dependencies:
-    "@babel/runtime" "^7.10.3"
-    "cheerio" "^1.0.0-rc.3"
-    "gatsby-core-utils" "^1.3.19"
-    "glob" "^7.1.6"
-    "idb-keyval" "^3.2.0"
-    "lodash" "^4.17.20"
-    "workbox-build" "^4.3.1"
 
 "gatsby-plugin-page-creator@^2.3.9":
   "integrity" "sha512-ZNfjSoJ3AyACP5FWo0rwoeuIoZdD58le7oCmcVHVks/KOS/pJVGn8GwcrHE6xxCNM4KzqdfNBGZVyM+7RUASyA=="
@@ -7913,11 +7800,6 @@
   "integrity" "sha512-FJhYRoDaiatfEkUK8HKlicmu/3SGFD51q3itKDGoSTysQJBnfOcxU5GxnhE1E6soB76MbT0MBtnKJuXyAx+96Q=="
   "resolved" "https://registry.npmjs.org/get-nonce/-/get-nonce-1.0.1.tgz"
   "version" "1.0.1"
-
-"get-own-enumerable-property-symbols@^3.0.0":
-  "integrity" "sha512-I0UBV/XOz1XkIJHEUDMZAbzCThU/H8DxmSfmdGcKPnVhu2VfFqr34jr9777IyaTYvxjedWhqVIilEDsCdP5G6g=="
-  "resolved" "https://registry.npmjs.org/get-own-enumerable-property-symbols/-/get-own-enumerable-property-symbols-3.0.2.tgz"
-  "version" "3.0.2"
 
 "get-port@^3.2.0":
   "integrity" "sha1-3Xzn3hh8Bsi/NTeWrHHgmfCYDrw="
@@ -8681,11 +8563,6 @@
   "resolved" "https://registry.npmjs.org/hex2rgba/-/hex2rgba-0.0.1.tgz"
   "version" "0.0.1"
 
-"hey-listen@^1.0.8":
-  "integrity" "sha512-COpmrF2NOg4TBWUJ5UVyaCU2A88wEMkUPK4hNqyCkqHbxT92BbvfjoSozkAIIm6XhicGlJHhFdullInrdhwU8Q=="
-  "resolved" "https://registry.npmjs.org/hey-listen/-/hey-listen-1.0.8.tgz"
-  "version" "1.0.8"
-
 "hicat@^0.7.0":
   "integrity" "sha1-pwTLP1fkn719OMLt16ujj/CzUmM="
   "resolved" "https://registry.npmjs.org/hicat/-/hicat-0.7.0.tgz"
@@ -8917,11 +8794,6 @@
   "version" "2.1.0"
   dependencies:
     "postcss" "^6.0.1"
-
-"idb-keyval@^3.2.0":
-  "integrity" "sha512-slx8Q6oywCCSfKgPgL0sEsXtPVnSbTLWpyiDcu6msHOyKOLari1TD1qocXVCft80umnkk3/Qqh3lwoFt8T/BPQ=="
-  "resolved" "https://registry.npmjs.org/idb-keyval/-/idb-keyval-3.2.0.tgz"
-  "version" "3.2.0"
 
 "ieee754@^1.1.4":
   "integrity" "sha512-4vf7I2LYV/HaWerSo3XmlMkp5eZ83i+/CDluXi/IGTs/O1sejBNhTtnxzmRZfvOUqj7lZjqHkeTvpgSFDlWZTg=="
@@ -9584,11 +9456,6 @@
   "resolved" "https://registry.npmjs.org/is-obj/-/is-obj-1.0.1.tgz"
   "version" "1.0.1"
 
-"is-obj@^1.0.1":
-  "integrity" "sha1-PkcprB9f3gJc19g6iW2rn09n2w8="
-  "resolved" "https://registry.npmjs.org/is-obj/-/is-obj-1.0.1.tgz"
-  "version" "1.0.1"
-
 "is-obj@^2.0.0":
   "integrity" "sha512-drqDG3cbczxxEJRoOXcOjtdp1J/lyp1mNn0xaznRs8+muBhgQcrnbspox5X5fOw0HnMnbfDzvnEMEtqDEJEo8w=="
   "resolved" "https://registry.npmjs.org/is-obj/-/is-obj-2.0.0.tgz"
@@ -9658,11 +9525,6 @@
   "version" "1.1.0"
   dependencies:
     "has-symbols" "^1.0.1"
-
-"is-regexp@^1.0.0":
-  "integrity" "sha1-/S2INUXEa6xaYz57mgnof6LLUGk="
-  "resolved" "https://registry.npmjs.org/is-regexp/-/is-regexp-1.0.0.tgz"
-  "version" "1.0.0"
 
 "is-relative-url@^3.0.0":
   "integrity" "sha512-U1iSYRlY2GIMGuZx7gezlB5dp1Kheaym7zKzO1PV06mOihiWTXejLwm4poEJysPyXF+HtK/BEd0DVlcCh30pEA=="
@@ -10213,11 +10075,6 @@
   "resolved" "https://registry.npmjs.org/lodash-es/-/lodash-es-4.17.15.tgz"
   "version" "4.17.15"
 
-"lodash._reinterpolate@^3.0.0":
-  "integrity" "sha1-DM8tiRZq8Ds2Y8eWU4t1rG4RTZ0="
-  "resolved" "https://registry.npmjs.org/lodash._reinterpolate/-/lodash._reinterpolate-3.0.0.tgz"
-  "version" "3.0.0"
-
 "lodash.clonedeep@4.5.0":
   "integrity" "sha1-4j8/nE+Pvd6HJSnBBxhXoIblzO8="
   "resolved" "https://registry.npmjs.org/lodash.clonedeep/-/lodash.clonedeep-4.5.0.tgz"
@@ -10278,21 +10135,6 @@
   "resolved" "https://registry.npmjs.org/lodash.sample/-/lodash.sample-4.2.1.tgz"
   "version" "4.2.1"
 
-"lodash.template@^4.4.0":
-  "integrity" "sha512-84vYFxIkmidUiFxidA/KjjH9pAycqW+h980j7Fuz5qxRtO9pgB7MDFTdys1N7A5mcucRiDyEq4fusljItR1T/A=="
-  "resolved" "https://registry.npmjs.org/lodash.template/-/lodash.template-4.5.0.tgz"
-  "version" "4.5.0"
-  dependencies:
-    "lodash._reinterpolate" "^3.0.0"
-    "lodash.templatesettings" "^4.0.0"
-
-"lodash.templatesettings@^4.0.0":
-  "integrity" "sha512-stgLz+i3Aa9mZgnjr/O+v9ruKZsPsndy7qPZOchbqk2cnTU1ZaldKK+v7m54WoKIyxiuMZTKT2H81F8BeAc3ZQ=="
-  "resolved" "https://registry.npmjs.org/lodash.templatesettings/-/lodash.templatesettings-4.2.0.tgz"
-  "version" "4.2.0"
-  dependencies:
-    "lodash._reinterpolate" "^3.0.0"
-
 "lodash.throttle@^4.1.1":
   "integrity" "sha1-wj6RtxAkKscMN/HhzaknTMOb8vQ="
   "resolved" "https://registry.npmjs.org/lodash.throttle/-/lodash.throttle-4.1.1.tgz"
@@ -10312,11 +10154,6 @@
   "integrity" "sha512-8xOcRHvCjnocdS5cpwXQXVzmmh5e5+saE2QGoeQmbKmRS6J3VQppPOIt0MnmE+4xlZoumy0GPG0D0MVIQbNA1A=="
   "resolved" "https://registry.npmjs.org/lodash/-/lodash-4.17.15.tgz"
   "version" "4.17.15"
-
-"lodash@^4.17.20":
-  "integrity" "sha512-PlhdFcillOINfeV7Ni6oF1TAEayyZBoZ8bcshTHqOYJYlrqzRK5hagpagky5o4HfCzzd1TRkXPMFq6cKk9rGmA=="
-  "resolved" "https://registry.npmjs.org/lodash/-/lodash-4.17.20.tgz"
-  "version" "4.17.20"
 
 "log-update@^3.0.0":
   "integrity" "sha512-ILKe88NeMt4gmDvk/eb615U/IVn7K9KWGkoYbdatQ69Z65nj1ZzjM6fHXfcs0Uge+e+EGnMW7DY4T9yko8vWFg=="
@@ -12175,18 +12012,6 @@
   dependencies:
     "ts-pnp" "^1.1.6"
 
-"popmotion@9.0.0-beta-8":
-  "integrity" "sha512-6eQzqursPvnP7ePvdfPeY4wFHmS3OLzNP8rJRvmfFfEIfpFqrQgLsM50Gd9AOvGKJtYJOFknNG+dsnzCpgIdAA=="
-  "resolved" "https://registry.npmjs.org/popmotion/-/popmotion-9.0.0-beta-8.tgz"
-  "version" "9.0.0-beta-8"
-  dependencies:
-    "@popmotion/easing" "^1.0.1"
-    "@popmotion/popcorn" "^0.4.2"
-    "framesync" "^4.0.4"
-    "hey-listen" "^1.0.8"
-    "style-value-types" "^3.1.6"
-    "tslib" "^1.10.0"
-
 "portfinder@^1.0.26":
   "integrity" "sha512-Xi7mKxJHHMI3rIUrnm/jjUgwhbYMkp/XKEcZX3aG4BrumLpq3nmoQMX+ClYnDZnZ/New7IatC1no5RX0zo1vXQ=="
   "resolved" "https://registry.npmjs.org/portfinder/-/portfinder-1.0.26.tgz"
@@ -12951,11 +12776,6 @@
     "minimist" "^1.2.0"
     "strip-json-comments" "~2.0.1"
 
-"react-awesome-styled-grid@3.0.7":
-  "integrity" "sha512-BuAIfzc2d7Xq45gikDkyMQtHbM2/MmRio5g+Jsb7sasIG+rL7ESHCwM6ZPus3RBgZ71sKPoSdtbYsqCR1+p9Nw=="
-  "resolved" "https://registry.npmjs.org/react-awesome-styled-grid/-/react-awesome-styled-grid-3.0.7.tgz"
-  "version" "3.0.7"
-
 "react-clientside-effect@^1.2.2":
   "integrity" "sha512-nRmoyxeok5PBO6ytPvSjKp9xwXg9xagoTK1mMjwnQxqM9Hd7MNPl+LS1bOSOe+CV2+4fnEquc7H/S8QD3q697A=="
   "resolved" "https://registry.npmjs.org/react-clientside-effect/-/react-clientside-effect-1.2.2.tgz"
@@ -13154,13 +12974,6 @@
     "get-nonce" "^1.0.0"
     "invariant" "^2.2.4"
     "tslib" "^1.0.0"
-
-"react-switch@5.0.1":
-  "integrity" "sha512-Pa5kvqRfX85QUCK1Jv0rxyeElbC3aNpCP5hV0LoJpU/Y6kydf0t4kRriQ6ZYA4kxWwAYk/cH51T4/sPzV9mCgQ=="
-  "resolved" "https://registry.npmjs.org/react-switch/-/react-switch-5.0.1.tgz"
-  "version" "5.0.1"
-  dependencies:
-    "prop-types" "^15.6.2"
 
 "react-typography@^0.16.1 || ^1.0.0-alpha.0", "react-typography@^0.16.19":
   "integrity" "sha512-kV2qLEsdm0x9P4YXQEDVc88tDb4Vg0h/vdVZGgbqaRn8ERvNzV76JHUeOby3vvcUYU5MPd5Kz5DPH9Bhp4I/iw=="
@@ -14293,11 +14106,6 @@
   "resolved" "https://registry.npmjs.org/simple-git/-/simple-git-2.6.0.tgz"
   "version" "2.6.0"
 
-"simple-json-fetch@1.0.1":
-  "integrity" "sha1-FH7bgH+0i4kdaka6HOwNo5N4eI0="
-  "resolved" "https://registry.npmjs.org/simple-json-fetch/-/simple-json-fetch-1.0.1.tgz"
-  "version" "1.0.1"
-
 "simple-swizzle@^0.2.2":
   "integrity" "sha1-pNprY1/8zMoz9w0Xy5JZLeleVXo="
   "resolved" "https://registry.npmjs.org/simple-swizzle/-/simple-swizzle-0.2.2.tgz"
@@ -14931,15 +14739,6 @@
     "is-decimal" "^1.0.2"
     "is-hexadecimal" "^1.0.0"
 
-"stringify-object@^3.3.0":
-  "integrity" "sha512-rHqiFh1elqCQ9WPLIC8I0Q/g/wj5J1eMkyoiD6eoQApWHP0FtlK7rqnhmabL5VUY9JQCcqwwvlOaSuutekgyrw=="
-  "resolved" "https://registry.npmjs.org/stringify-object/-/stringify-object-3.3.0.tgz"
-  "version" "3.3.0"
-  dependencies:
-    "get-own-enumerable-property-symbols" "^3.0.0"
-    "is-obj" "^1.0.1"
-    "is-regexp" "^1.0.0"
-
 "strip-ansi@^3", "strip-ansi@^3.0.0", "strip-ansi@^3.0.1", "strip-ansi@3.0.1":
   "integrity" "sha1-ajhfuIU9lS1f8F0Oiq+UJ43GPc8="
   "resolved" "https://registry.npmjs.org/strip-ansi/-/strip-ansi-3.0.1.tgz"
@@ -14989,14 +14788,6 @@
   "integrity" "sha512-3xurFv5tEgii33Zi8Jtp55wEIILR9eh34FAW00PZf+JnSsTmV/ioewSgQl97JHvgjoRGwPShsWm+IdrxB35d0w=="
   "resolved" "https://registry.npmjs.org/strip-bom/-/strip-bom-4.0.0.tgz"
   "version" "4.0.0"
-
-"strip-comments@^1.0.2":
-  "integrity" "sha512-kL97alc47hoyIQSV165tTt9rG5dn4w1dNnBhOQ3bOU1Nc1hel09jnXANaHJ7vzHLd4Ju8kseDGzlev96pghLFw=="
-  "resolved" "https://registry.npmjs.org/strip-comments/-/strip-comments-1.0.2.tgz"
-  "version" "1.0.2"
-  dependencies:
-    "babel-extract-comments" "^1.0.0"
-    "babel-plugin-transform-object-rest-spread" "^6.26.0"
 
 "strip-dirs@^2.0.0":
   "integrity" "sha512-JOCxOeKLm2CAS73y/U4ZeZPTkE+gNVCzKt7Eox84Iej1LT/2pTWYpZKJuxwQpvX1LiZb1xokNR7RLfuBAa7T3g=="
@@ -15066,14 +14857,6 @@
   dependencies:
     "inline-style-parser" "0.1.1"
 
-"style-value-types@^3.1.6", "style-value-types@^3.1.7":
-  "integrity" "sha512-jPaG5HcAPs3vetSwOJozrBXxuHo9tjZVnbRyBjxqb00c2saIoeuBJc1/2MtvB8eRZy41u/BBDH0CpfzWixftKg=="
-  "resolved" "https://registry.npmjs.org/style-value-types/-/style-value-types-3.1.7.tgz"
-  "version" "3.1.7"
-  dependencies:
-    "hey-listen" "^1.0.8"
-    "tslib" "^1.10.0"
-
 "styled-components@>= 2", "styled-components@>= 3", "styled-components@>=2.0.0", "styled-components@5.1.1":
   "integrity" "sha512-1ps8ZAYu2Husx+Vz8D+MvXwEwvMwFv+hqqUwhNlDN5ybg6A+3xyW1ECrAgywhvXapNfXiz79jJyU0x22z0FFTg=="
   "resolved" "https://registry.npmjs.org/styled-components/-/styled-components-5.1.1.tgz"
@@ -15108,17 +14891,6 @@
     "@styled-system/typography" "^5.1.2"
     "@styled-system/variant" "^5.1.5"
     "object-assign" "^4.1.1"
-
-"stylefire@^7.0.2":
-  "integrity" "sha512-Q0l7NSeFz/OkX+o6/7Zg3VZxSAZeQzQpYomWmIpOehFM/rJNMSLVX5fgg6Q48ut2ETNKwdhm97mPNU643EBCoQ=="
-  "resolved" "https://registry.npmjs.org/stylefire/-/stylefire-7.0.3.tgz"
-  "version" "7.0.3"
-  dependencies:
-    "@popmotion/popcorn" "^0.4.4"
-    "framesync" "^4.0.0"
-    "hey-listen" "^1.0.8"
-    "style-value-types" "^3.1.7"
-    "tslib" "^1.10.0"
 
 "stylehacks@^4.0.0":
   "integrity" "sha512-7GlLk9JwlElY4Y6a/rmbH2MhVlTyVmiJd1PfTCqFaIBEGMYNsrO/v3SeGTdhBThLg4Z+NbOk/qFMwCa+J+3p/g=="
@@ -16588,132 +16360,6 @@
   "integrity" "sha512-Hz/mrNwitNRh/HUAtM/VT/5VH+ygD6DV7mYKZAtHOrbs8U7lvPS6xf7EJKMF0uW1KJCl0H701g3ZGus+muE5vQ=="
   "resolved" "https://registry.npmjs.org/word-wrap/-/word-wrap-1.2.3.tgz"
   "version" "1.2.3"
-
-"workbox-background-sync@^4.3.1":
-  "integrity" "sha512-1uFkvU8JXi7L7fCHVBEEnc3asPpiAL33kO495UMcD5+arew9IbKW2rV5lpzhoWcm/qhGB89YfO4PmB/0hQwPRg=="
-  "resolved" "https://registry.npmjs.org/workbox-background-sync/-/workbox-background-sync-4.3.1.tgz"
-  "version" "4.3.1"
-  dependencies:
-    "workbox-core" "^4.3.1"
-
-"workbox-broadcast-update@^4.3.1":
-  "integrity" "sha512-MTSfgzIljpKLTBPROo4IpKjESD86pPFlZwlvVG32Kb70hW+aob4Jxpblud8EhNb1/L5m43DUM4q7C+W6eQMMbA=="
-  "resolved" "https://registry.npmjs.org/workbox-broadcast-update/-/workbox-broadcast-update-4.3.1.tgz"
-  "version" "4.3.1"
-  dependencies:
-    "workbox-core" "^4.3.1"
-
-"workbox-build@^4.3.1":
-  "integrity" "sha512-UHdwrN3FrDvicM3AqJS/J07X0KXj67R8Cg0waq1MKEOqzo89ap6zh6LmaLnRAjpB+bDIz+7OlPye9iii9KBnxw=="
-  "resolved" "https://registry.npmjs.org/workbox-build/-/workbox-build-4.3.1.tgz"
-  "version" "4.3.1"
-  dependencies:
-    "@babel/runtime" "^7.3.4"
-    "@hapi/joi" "^15.0.0"
-    "common-tags" "^1.8.0"
-    "fs-extra" "^4.0.2"
-    "glob" "^7.1.3"
-    "lodash.template" "^4.4.0"
-    "pretty-bytes" "^5.1.0"
-    "stringify-object" "^3.3.0"
-    "strip-comments" "^1.0.2"
-    "workbox-background-sync" "^4.3.1"
-    "workbox-broadcast-update" "^4.3.1"
-    "workbox-cacheable-response" "^4.3.1"
-    "workbox-core" "^4.3.1"
-    "workbox-expiration" "^4.3.1"
-    "workbox-google-analytics" "^4.3.1"
-    "workbox-navigation-preload" "^4.3.1"
-    "workbox-precaching" "^4.3.1"
-    "workbox-range-requests" "^4.3.1"
-    "workbox-routing" "^4.3.1"
-    "workbox-strategies" "^4.3.1"
-    "workbox-streams" "^4.3.1"
-    "workbox-sw" "^4.3.1"
-    "workbox-window" "^4.3.1"
-
-"workbox-cacheable-response@^4.3.1":
-  "integrity" "sha512-Rp5qlzm6z8IOvnQNkCdO9qrDgDpoPNguovs0H8C+wswLuPgSzSp9p2afb5maUt9R1uTIwOXrVQMmPfPypv+npw=="
-  "resolved" "https://registry.npmjs.org/workbox-cacheable-response/-/workbox-cacheable-response-4.3.1.tgz"
-  "version" "4.3.1"
-  dependencies:
-    "workbox-core" "^4.3.1"
-
-"workbox-core@^4.3.1":
-  "integrity" "sha512-I3C9jlLmMKPxAC1t0ExCq+QoAMd0vAAHULEgRZ7kieCdUd919n53WC0AfvokHNwqRhGn+tIIj7vcb5duCjs2Kg=="
-  "resolved" "https://registry.npmjs.org/workbox-core/-/workbox-core-4.3.1.tgz"
-  "version" "4.3.1"
-
-"workbox-expiration@^4.3.1":
-  "integrity" "sha512-vsJLhgQsQouv9m0rpbXubT5jw0jMQdjpkum0uT+d9tTwhXcEZks7qLfQ9dGSaufTD2eimxbUOJfWLbNQpIDMPw=="
-  "resolved" "https://registry.npmjs.org/workbox-expiration/-/workbox-expiration-4.3.1.tgz"
-  "version" "4.3.1"
-  dependencies:
-    "workbox-core" "^4.3.1"
-
-"workbox-google-analytics@^4.3.1":
-  "integrity" "sha512-xzCjAoKuOb55CBSwQrbyWBKqp35yg1vw9ohIlU2wTy06ZrYfJ8rKochb1MSGlnoBfXGWss3UPzxR5QL5guIFdg=="
-  "resolved" "https://registry.npmjs.org/workbox-google-analytics/-/workbox-google-analytics-4.3.1.tgz"
-  "version" "4.3.1"
-  dependencies:
-    "workbox-background-sync" "^4.3.1"
-    "workbox-core" "^4.3.1"
-    "workbox-routing" "^4.3.1"
-    "workbox-strategies" "^4.3.1"
-
-"workbox-navigation-preload@^4.3.1":
-  "integrity" "sha512-K076n3oFHYp16/C+F8CwrRqD25GitA6Rkd6+qAmLmMv1QHPI2jfDwYqrytOfKfYq42bYtW8Pr21ejZX7GvALOw=="
-  "resolved" "https://registry.npmjs.org/workbox-navigation-preload/-/workbox-navigation-preload-4.3.1.tgz"
-  "version" "4.3.1"
-  dependencies:
-    "workbox-core" "^4.3.1"
-
-"workbox-precaching@^4.3.1":
-  "integrity" "sha512-piSg/2csPoIi/vPpp48t1q5JLYjMkmg5gsXBQkh/QYapCdVwwmKlU9mHdmy52KsDGIjVaqEUMFvEzn2LRaigqQ=="
-  "resolved" "https://registry.npmjs.org/workbox-precaching/-/workbox-precaching-4.3.1.tgz"
-  "version" "4.3.1"
-  dependencies:
-    "workbox-core" "^4.3.1"
-
-"workbox-range-requests@^4.3.1":
-  "integrity" "sha512-S+HhL9+iTFypJZ/yQSl/x2Bf5pWnbXdd3j57xnb0V60FW1LVn9LRZkPtneODklzYuFZv7qK6riZ5BNyc0R0jZA=="
-  "resolved" "https://registry.npmjs.org/workbox-range-requests/-/workbox-range-requests-4.3.1.tgz"
-  "version" "4.3.1"
-  dependencies:
-    "workbox-core" "^4.3.1"
-
-"workbox-routing@^4.3.1":
-  "integrity" "sha512-FkbtrODA4Imsi0p7TW9u9MXuQ5P4pVs1sWHK4dJMMChVROsbEltuE79fBoIk/BCztvOJ7yUpErMKa4z3uQLX+g=="
-  "resolved" "https://registry.npmjs.org/workbox-routing/-/workbox-routing-4.3.1.tgz"
-  "version" "4.3.1"
-  dependencies:
-    "workbox-core" "^4.3.1"
-
-"workbox-strategies@^4.3.1":
-  "integrity" "sha512-F/+E57BmVG8dX6dCCopBlkDvvhg/zj6VDs0PigYwSN23L8hseSRwljrceU2WzTvk/+BSYICsWmRq5qHS2UYzhw=="
-  "resolved" "https://registry.npmjs.org/workbox-strategies/-/workbox-strategies-4.3.1.tgz"
-  "version" "4.3.1"
-  dependencies:
-    "workbox-core" "^4.3.1"
-
-"workbox-streams@^4.3.1":
-  "integrity" "sha512-4Kisis1f/y0ihf4l3u/+ndMkJkIT4/6UOacU3A4BwZSAC9pQ9vSvJpIi/WFGQRH/uPXvuVjF5c2RfIPQFSS2uA=="
-  "resolved" "https://registry.npmjs.org/workbox-streams/-/workbox-streams-4.3.1.tgz"
-  "version" "4.3.1"
-  dependencies:
-    "workbox-core" "^4.3.1"
-
-"workbox-sw@^4.3.1":
-  "integrity" "sha512-0jXdusCL2uC5gM3yYFT6QMBzKfBr2XTk0g5TPAV4y8IZDyVNDyj1a8uSXy3/XrvkVTmQvLN4O5k3JawGReXr9w=="
-  "resolved" "https://registry.npmjs.org/workbox-sw/-/workbox-sw-4.3.1.tgz"
-  "version" "4.3.1"
-
-"workbox-window@^4.3.1":
-  "integrity" "sha512-C5gWKh6I58w3GeSc0wp2Ne+rqVw8qwcmZnQGpjiek8A2wpbxSJb1FdCoQVO+jDJs35bFgo/WETgl1fqgsxN0Hg=="
-  "resolved" "https://registry.npmjs.org/workbox-window/-/workbox-window-4.3.1.tgz"
-  "version" "4.3.1"
-  dependencies:
-    "workbox-core" "^4.3.1"
 
 "worker-farm@^1.7.0":
   "integrity" "sha512-rvw3QTZc8lAxyVrqcSGVm5yP/IJ2UcB3U0graE3LCFoZ0Yn2x4EoVSqJKdB/T5M+FLcRPjz4TDacRf3OCfNUzw=="

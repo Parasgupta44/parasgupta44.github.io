@@ -1,45 +1,28 @@
 import React from 'react'
-import styled from 'styled-components'
-import { withPrefix } from 'gatsby'
-import loadable from '@loadable/component'
-import Hero from '../components/hero'
-import Wrapper from '../components/wrapper'
-import SEO from '../components/SEO'
+import { Link, withPrefix } from 'gatsby'
+
+import Layout from '../components/blog-components/layout'
+import SEO from '../components/blog-components/seo'
 import ThemeProvider from '../components/blog-components/ThemeProvider'
-
-const Layout = loadable(() => import('../components/layout'))
-
-const MainTitle = styled.h1`
-  line-height: 1.5;
-  text-align: center;
-  font-size: 3rem;
-`
-
-const Icon = styled.div`
-  width: 150px;
-  margin: 0 auto;
-`
-
-const Text = styled.p`
-  text-align: center;
-`
 
 const NotFoundPage = ({ location }) => (
   <ThemeProvider>
-    <Layout location={location} noCover={true}>
-      <SEO title="Page Not Found" />
-      <Hero heroImg={withPrefix('/images/404.jpeg')} title="404" />
-      <Wrapper>
-        <MainTitle>404 Page Not Found</MainTitle>
-        <Icon>
-          <img src={withPrefix('/images/ufo-and-cow.svg')} alt="ufo and cow" />
-        </Icon>
-        <Text>
+    <section css={{ height: '100%', minHeight: '100vh' }}>
+      <Layout location={location}>
+        <SEO title="Page Not Found" />
+        <h1 css={{ textAlign: 'center', marginTop: 0 }}>404 Page Not Found</h1>
+        <div css={{ width: 150, margin: '0 auto' }}>
+          <img src={withPrefix('/images/ufo-and-cow.svg')} alt="UFO and cow" />
+        </div>
+        <p css={{ textAlign: 'center' }}>
           Wanderer, looks like you've followed a broken link or entered a URL
           that doesn't exist on this site yet.
-        </Text>
-      </Wrapper>
-    </Layout>
+        </p>
+        <p css={{ textAlign: 'center' }}>
+          <Link to="/">Go home</Link> or <Link to="/blogIndex/">read the blog</Link>.
+        </p>
+      </Layout>
+    </section>
   </ThemeProvider>
 )
 

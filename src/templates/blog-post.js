@@ -1,4 +1,4 @@
-import React from 'react'
+import React, { useEffect, useRef } from 'react'
 import { Link, graphql } from 'gatsby'
 
 import Bio from '../components/blog-components/bio'
@@ -9,6 +9,37 @@ import ThemeProvider from '../components/blog-components/ThemeProvider'
 import ThemeContext from '../components/blog-components/ThemeContext'
 import { getTheme } from '../utils/theme'
 
+// Thin bar at the top of the page that fills as you scroll through a post.
+const ReadingProgress = () => {
+  const bar = useRef(null)
+
+  useEffect(() => {
+    let frame = null
+    const update = () => {
+      frame = null
+      const doc = document.documentElement
+      const scrollable = doc.scrollHeight - window.innerHeight
+      const progress = scrollable > 0 ? window.scrollY / scrollable : 0
+      if (bar.current) {
+        bar.current.style.transform = `scaleX(${Math.min(1, Math.max(0, progress))})`
+      }
+    }
+    const onScroll = () => {
+      if (frame === null) frame = window.requestAnimationFrame(update)
+    }
+    update()
+    window.addEventListener('scroll', onScroll, { passive: true })
+    window.addEventListener('resize', onScroll)
+    return () => {
+      window.removeEventListener('scroll', onScroll)
+      window.removeEventListener('resize', onScroll)
+      if (frame !== null) window.cancelAnimationFrame(frame)
+    }
+  }, [])
+
+  return <div ref={bar} className="reading-progress" aria-hidden="true" />
+}
+
 const BlogPostTemplate = ({ data, pageContext, location }) => {
   const post = data.markdownRemark
   const siteTitle = data.site.siteMetadata.title
@@ -16,6 +47,7 @@ const BlogPostTemplate = ({ data, pageContext, location }) => {
 
   return (
     <ThemeProvider>
+      <ReadingProgress />
       <section css={{ height: '100%', minHeight: '100vh' }}>
         <ThemeContext.Consumer>
           {({ theme }) => (

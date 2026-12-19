@@ -2,18 +2,19 @@ name: Gatsby Publish
 
 # Push to dev -> build the Gatsby site -> force-push public/ as a single
 # commit to master, which GitHub Pages serves at guptaparas.in.
+# Push to any other branch -> build only (checks it works, deploys nothing).
 # Rollback: git push -f origin live-backup-2026-12:master
 on:
   push:
-    branches:
-      - dev
+    branches-ignore:
+      - master
   workflow_dispatch:
 
 permissions:
   contents: write
 
 concurrency:
-  group: deploy
+  group: build-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
@@ -35,7 +36,9 @@ jobs:
 
       - run: yarn build
 
-      - uses: peaceiris/actions-gh-pages@v4
+      - name: Deploy to master (dev branch only)
+        if: github.ref == 'refs/heads/dev'
+        uses: peaceiris/actions-gh-pages@v4
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_branch: master

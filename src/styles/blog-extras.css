@@ -1,0 +1,67 @@
+/* Heading "#" links (plugins/gatsby-remark-heading-links) */
+.heading-anchor {
+  margin-left: 0.4em;
+  opacity: 0;
+  font-weight: normal;
+  text-decoration: none;
+  box-shadow: none !important;
+  border-bottom: none !important;
+  transition: opacity 0.2s ease-in-out;
+}
+
+h1:hover .heading-anchor,
+h2:hover .heading-anchor,
+h3:hover .heading-anchor,
+h4:hover .heading-anchor,
+h5:hover .heading-anchor,
+h6:hover .heading-anchor,
+.heading-anchor:focus {
+  opacity: 0.6;
+}
+
+/* Copy button on code blocks (gatsby-browser.js) */
+.gatsby-highlight {
+  position: relative;
+}
+
+.copy-code-button {
+  position: absolute;
+  top: 0.5em;
+  right: 0.5em;
+  padding: 0.2em 0.6em;
+  font-family: Montserrat, sans-serif;
+  font-size: 0.7rem;
+  color: inherit;
+  background: rgba(127, 127, 127, 0.15);
+  border: 1px solid rgba(127, 127, 127, 0.4);
+  border-radius: 4px;
+  cursor: pointer;
+  opacity: 0;
+  transition: opacity 0.2s ease-in-out;
+}
+
+.gatsby-highlight:hover .copy-code-button,
+.copy-code-button:focus {
+  opacity: 1;
+}
+
+/* Touch screens have no hover: always show the button */
+@media (hover: none) {
+  .copy-code-button {
+    opacity: 1;
+  }
+}
+
+/* Reading progress bar (src/templates/blog-post.js) */
+.reading-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 3px;
+  width: 100%;
+  background: #ed097b;
+  transform-origin: 0 50%;
+  transform: scaleX(0);
+  z-index: 1000;
+  pointer-events: none;
+}

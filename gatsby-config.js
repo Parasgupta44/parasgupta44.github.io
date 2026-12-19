@@ -51,6 +51,7 @@ module.exports = {
               wrapperStyle: `margin-bottom: 1.0725rem`,
             },
           },
+          `gatsby-remark-heading-links`, // local plugin: plugins/
           `gatsby-remark-prismjs`,
           `gatsby-remark-copy-linked-files`,
           `gatsby-remark-smartypants`,
@@ -73,16 +74,8 @@ module.exports = {
         icon: config.icon,
       },
     },
-    `gatsby-plugin-offline`,
     `gatsby-plugin-react-helmet`,
     `gatsby-plugin-styled-components`,
-    {
-      resolve: `gatsby-plugin-google-fonts`,
-      options: {
-        fonts: ['Special Elite'], // used by the 404 page hero title
-        display: 'swap',
-      },
-    },
     {
       resolve: `gatsby-plugin-typography`,
       options: {
