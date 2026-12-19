@@ -187,13 +187,14 @@ const Layout = ({ location, title, children }) => {
           {` `}
         </div>
         <div style={{ float: 'right' }}>
-          <Link to="/" style={{ boxShadow: '0 0 0 0 currentColor' }}>
+          <Link to="/" aria-label="Home" style={{ boxShadow: '0 0 0 0 currentColor' }}>
             <FaHome />
           </Link>
           {` `}
           <a
             style={{ boxShadow: '0 0 0 0 currentColor' }}
             href={config.social.linkedin}
+            aria-label="LinkedIn"
             rel="noopener noreferrer"
             target="_blank"
           >
@@ -203,6 +204,7 @@ const Layout = ({ location, title, children }) => {
           <a
             style={{ boxShadow: '0 0 0 0 currentColor' }}
             href={config.social.github}
+            aria-label="GitHub"
             rel="noopener noreferrer"
             target="_blank"
           >
@@ -212,6 +214,7 @@ const Layout = ({ location, title, children }) => {
           <a
             style={{ boxShadow: '0 0 0 0 currentColor' }}
             href={config.social.twitter}
+            aria-label="Twitter"
             rel="noopener noreferrer"
             target="_blank"
           >
@@ -221,6 +224,7 @@ const Layout = ({ location, title, children }) => {
           <a
             style={{ boxShadow: '0 0 0 0 currentColor' }}
             href="https://www.goodreads.com/user/show/121912597-paras-gupta"
+            aria-label="Goodreads"
             rel="noopener noreferrer"
             target="_blank"
           >

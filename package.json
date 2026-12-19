@@ -42,7 +42,6 @@
     "typography-theme-wordpress-2016": "^0.16.19"
   },
   "devDependencies": {
-    "gh-pages": "2.2.0",
     "prettier": "1.19.1"
   },
   "keywords": [
@@ -53,7 +52,6 @@
     "build": "node scripts/gatsby.js build",
     "develop": "node scripts/gatsby.js develop",
     "start": "npm run develop",
-    "deploy": "gatsby build --prefix-paths && gh-pages -d public",
     "format": "prettier --write \"src/**/*.js\"",
     "test": "echo \"Write tests! -> https://gatsby.app/unit-testing\""
   },

@@ -53,6 +53,7 @@ const AboutIndex = ({ data, location }: PageProps<Data>) => {
                 <a
                   style={{ boxShadow: '0 0 0 0 currentColor' }}
                   href={config.social.linkedin}
+                  aria-label="LinkedIn"
                   rel="noopener noreferrer"
                   target="_blank"
                 >
@@ -63,6 +64,7 @@ const AboutIndex = ({ data, location }: PageProps<Data>) => {
                 <a
                   style={{ boxShadow: '0 0 0 0 currentColor' }}
                   href={config.social.twitter}
+                  aria-label="Twitter"
                   rel="noopener noreferrer"
                   target="_blank"
                 >
@@ -74,6 +76,7 @@ const AboutIndex = ({ data, location }: PageProps<Data>) => {
                 <a
                   style={{ boxShadow: '0 0 0 0 currentColor' }}
                   href={config.social.github}
+                  aria-label="GitHub"
                   rel="noopener noreferrer"
                   target="_blank"
                 >
@@ -96,13 +99,14 @@ const AboutIndex = ({ data, location }: PageProps<Data>) => {
                 Go back to the{' '}
                 <Link
                   to="/blogIndex/"
+                  aria-label="Blog"
                   style={{ boxShadow: '0 0 0 0 currentColor' }}
                 >
                   <em>
                     <FaBlog />,
                   </em>
                 </Link>{' '}
-                <Link to="/" style={{ boxShadow: '0 0 0 0 currentColor' }}>
+                <Link to="/" aria-label="Home" style={{ boxShadow: '0 0 0 0 currentColor' }}>
                   <em>
                     <FaHome />
                   </em>

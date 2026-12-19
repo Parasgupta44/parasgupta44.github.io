@@ -64,6 +64,7 @@ const Home = ({ data, location }: PageProps<Data>) => {
                 <a
                   style={{ boxShadow: '0 0 0 0 currentColor' }}
                   href={config.social.linkedin}
+                  aria-label="LinkedIn"
                   rel="noopener noreferrer"
                   target="_blank"
                 >
@@ -74,6 +75,7 @@ const Home = ({ data, location }: PageProps<Data>) => {
                 <a
                   style={{ boxShadow: '0 0 0 0 currentColor' }}
                   href={config.social.twitter}
+                  aria-label="Twitter"
                   rel="noopener noreferrer"
                   target="_blank"
                 >
@@ -85,6 +87,7 @@ const Home = ({ data, location }: PageProps<Data>) => {
                 <a
                   style={{ boxShadow: '0 0 0 0 currentColor' }}
                   href={config.social.github}
+                  aria-label="GitHub"
                   rel="noopener noreferrer"
                   target="_blank"
                 >
