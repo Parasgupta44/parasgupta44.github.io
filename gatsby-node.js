@@ -1,5 +1,10 @@
 const path = require(`path`)
 const { createFilePath } = require(`gatsby-source-filesystem`)
+const {
+  splitCategories,
+  categorySlug,
+  categoryPath,
+} = require(`./src/utils/categories`)
 
 exports.createPages = async ({ graphql, actions }) => {
   const { createPage } = actions
@@ -16,6 +21,7 @@ exports.createPages = async ({ graphql, actions }) => {
             node {
               fields {
                 slug
+                categories
               }
               frontmatter {
                 title
@@ -48,6 +54,27 @@ exports.createPages = async ({ graphql, actions }) => {
       },
     })
   })
+
+  // Create one page per category: /category/<slug>/
+  // Names that differ only in case/punctuation share a page.
+  const categoryTemplate = path.resolve(`./src/templates/category.js`)
+  const categories = new Map()
+  posts.forEach(({ node }) => {
+    ;(node.fields.categories || []).forEach(name => {
+      const slug = categorySlug(name)
+      if (!categories.has(slug)) categories.set(slug, { name, names: [] })
+      const entry = categories.get(slug)
+      if (!entry.names.includes(name)) entry.names.push(name)
+    })
+  })
+
+  categories.forEach(({ name, names }) => {
+    createPage({
+      path: categoryPath(name),
+      component: categoryTemplate,
+      context: { category: name, names },
+    })
+  })
 }
 
 exports.onCreateNode = ({ node, actions, getNode }) => {
@@ -59,6 +86,11 @@ exports.onCreateNode = ({ node, actions, getNode }) => {
       name: `slug`,
       node,
       value,
+    })
+    createNodeField({
+      name: `categories`,
+      node,
+      value: splitCategories(node.frontmatter && node.frontmatter.categories),
     })
   }
 }

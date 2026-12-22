@@ -65,3 +65,26 @@ h6:hover .heading-anchor,
   z-index: 1000;
   pointer-events: none;
 }
+
+/* Category links under a post's date (src/templates/blog-post.js) */
+.post-categories a {
+  margin-right: 0.75em;
+  white-space: nowrap;
+}
+
+/* Table of contents on long posts (src/templates/blog-post.js) */
+.post-toc {
+  margin-bottom: 1.75rem;
+  padding: 0.75rem 1rem;
+  border: 1px solid rgba(127, 127, 127, 0.35);
+  border-radius: 6px;
+  font-size: 0.9rem;
+}
+
+.post-toc ul {
+  margin: 0.4rem 0 0 1.1rem;
+}
+
+.post-toc li {
+  margin-bottom: 0.2rem;
+}
